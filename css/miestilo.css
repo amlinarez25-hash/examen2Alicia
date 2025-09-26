@@ -1,0 +1,223 @@
+body {
+    background-color: beige;
+}
+
+#plato {
+    background-color: lightgray;
+    padding: 100px;
+
+}
+
+.amatic-sc-regular {
+    font-family: "Amatic SC", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.amatic-sc-bold {
+    font-family: "Amatic SC", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+#plato h1 {
+    font-size: 80px;
+}
+
+#plato button {
+    border-radius: 100px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#header button {
+    border-radius: 100px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#header{
+    background-color: rgb(255, 255, 255);
+}
+
+
+#about {
+    padding: 100px;
+}
+
+.griscentro{
+    color: gray;
+    font-size: 20px;
+}
+
+
+#about h2 {
+    font-size: 50px;
+}
+
+#help h2 {
+    font-size: 50px;
+}
+
+.rojo{
+    color:#ce1212;
+}
+
+
+.check{
+    color:#ce1212;
+    font-size: 20px;
+}
+
+.margen_externo_columna{
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.margen_interno_columna{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+
+#footer{
+    padding: 50px;
+    background-color: black;
+}
+
+
+#footer h5{
+    color: white;
+    padding-left: 15px;
+    padding-top: 5px;
+}
+
+
+#footer p{
+    color: gray;
+    padding-left: 15px;
+}
+
+
+.iconos1{
+    color: rgb(144, 140, 140);
+    font-size: 25px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-right: 6px;
+    padding-left: 6px;
+}
+
+.iconos2{
+    color: rgb(144, 140, 140);
+    font-size: 15px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-right: 7px;
+    padding-left: 7px;
+    margin-right: 10px;
+}
+
+.margin{
+    margin-left: 15px;
+}
+
+#form{
+    padding: 100px;
+}
+
+.blanco{
+    color: white;
+}
+
+#copy{
+    background-color: black;
+}
+
+.padding{
+    padding-left: 10px;
+}
+
+
+#menu{
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+#menu h5{
+    font-size: small;
+}
+
+#menu h2{
+    font-size: 40px;
+}
+
+#menu button{
+    padding-right: 20px;
+}
+
+.platillos{
+    height: 300px;
+    width: auto;
+}
+
+.grisaceo{
+    color: gray;
+}
+
+.stroke{
+    border-color: #ce1212;
+}
+
+#help{
+    padding-top: 40px;
+    padding-bottom: 10px;
+
+}
+
+.iconos3{
+    color: rgb(255, 255, 255);
+    background-color: #ce1212;
+    border-radius: 100px;
+    font-size: 25px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 8px;
+    padding-left: 8px;
+    margin-right: 10px;
+}
+
+.paddings{
+    padding:15px
+}
+
+.fondogris{
+    background-color: rgb(242, 242, 242);
+}
+
+.margen_interno_columna{
+    padding-left: 30px;
+}
+
+#form button {
+    border-radius: 100px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.sombra{
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.paddings2{
+    padding-top:20px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+#form{
+    padding-top: 30px;
+}
